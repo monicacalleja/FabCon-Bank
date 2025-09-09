@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "LakehouseBankChurnData"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ddd9c987-299d-9aef-467b-0f5d8f3f1b11"
+  }
+}

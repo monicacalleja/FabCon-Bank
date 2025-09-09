@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Bank and Customer data"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2f8d6f0a-8e68-968e-4251-e63c70beba86"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "MLExperiment",
+    "displayName": "churn_experiment"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "18c65962-b24c-bfcf-4c05-bd740171acc1"
+  }
+}

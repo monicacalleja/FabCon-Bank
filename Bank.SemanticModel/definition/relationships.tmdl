@@ -1,0 +1,8 @@
+relationship 5915b9cb-2eea-2d2c-3424-29f24022ba92
+	fromColumn: customer_churn_data.AccounManagerID
+	toColumn: account_manager.AccountManagerID
+
+relationship d99b1024-30db-38b2-25c6-df0f5a0cb52c
+	fromColumn: customer_churn_data.OfficeID
+	toColumn: office_data.OfficeID
+
